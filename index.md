@@ -40,6 +40,7 @@ My research primarily focuses on leveraging advanced deep learning techniques to
 
 ## Awards
 
+- **[2026]** HDR Excellent Team Awards (Runner-up), FEIT, UTS
 - **[Mar. 2026]** UTS International Research Scholarship (UTS IRS)
 - **[Mar. 2026]** UTS President's Scholarship
 - **[Nov. 2024]** IEEE SMC Best Student Paper Award
