@@ -12,6 +12,7 @@
 - **[J1]** Zirui Zhang, Min Hao, Xumin Huang, **Chen Shang**, Rong Yu, Jiawen Kang, Zehui Xiong, Ryan Wen Liu, “Social Attention Network Fused Multi-Patch Temporal-Variable Dependency Based Trajectory Prediction for Internet of Vehicles,” *IEEE Internet of Things Journal*, vol. 11, no. 19, pp. 32244-32258, Oct. 1, 2024. (IF=8.2, JCR Q1)    [[IEEE Link](https://ieeexplore.ieee.org/document/10589564)]
 
 ### Conferences
+- **[C8]** **Chen Shang**, Manh Duc Bui, Hoang Thai Dinh, Sunwoo Kim, Moe Z. Win, and Diep N. Nguyen, “Privacy-Preserving Multi-Modal Beam Selection via Efficient Homomorphically Encrypted Federated Learning,” *IEEE INFOCOM 2027* (accepted).
 - **[C7]** **Chen Shang**, Dinh Thai Hoang, Diep N. Nguyen, Carlos Kuhn, Yibeltal Fantahun Alem, and Mohammad Abu Alsheikh, “Learning-Aided IMM Filtering for Robust Predictive Beamforming in ISAC-Enabled V2X,” *IEEE Global Communications Conference 2026* (accepted).
 - **[C6]** **Chen Shang**, Dinh Thai Hoang, Diep N. Nguyen, and Jiadong Yu, “Robust Beam Prediction for V2X Networks with Multi-Modal Sensing,” *IEEE Global Communications Conference 2026* (accepted).
 - **[C5]** **Chen Shang**, Dinh Thai Hoang, D. N. Nguyen, and J. Yu, “Spiking personalized federated learning for brain-computer interface-enabled immersive communications,” *INFOCOM Workshop* (accepted), 2026. [[IEEE Link](https://ieeexplore.ieee.org/document/11571348)]
